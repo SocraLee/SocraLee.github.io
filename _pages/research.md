@@ -7,6 +7,13 @@ redirect_from:
   - /research
 ---
 
+## EvoClinician: Self-Evolving System for White-Box Multimodal Clinical Reasoning
+Jun 2026 – Sep 2026, Microsoft AI
+- Designed EvoClinician, a self-evolving framework that builds fully interpretable and auditable medical intelligence from multimodal EHR data.
+- Enabled autonomous co-evolution of a perception module that dynamically acquires missing features from the relevant modalities and a cognition module that refines its decision graph to exploit them for more accurate clinical predictions.
+- Achieved state-of-the-art performance over EHR foundation models and generic baselines across diverse clinical tasks while remaining fully interpretable.
+
+
 ## MicroDiffuse3D: Foundation Model for 3D Microscopy Imaging Restoration
 2024 – 2026
 - Developed MicroDiffuse3D, the first volumetric restoration foundation model for 3D microscopy imaging.
@@ -24,7 +31,7 @@ redirect_from:
 May 2024 – Aug 2024, GE HealthCare
 - Developed a multi-agent system for single cell analysis, enabling low-code solutions in the field.
 - Streamlined programming into requirement parsing, API assignment, and parameter selection, each handled by an LLM group.
-- Evaluated the multi-agent system against single language models, demonstrating significant improvements.
+- Improved the accuracy of API invocation and parameter prediction over baseline agents.
 
 
 ## GNN-based Cross-domain Recommender System
