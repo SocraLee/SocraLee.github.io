@@ -10,7 +10,7 @@ redirect_from:
 
 I am a PhD student from University of Washington, advised by [Prof. Sheng Wang](https://homes.cs.washington.edu/~swang/). Previously, I received my M.Eng. degree from UC Berkeley in 2024 and my B.S. degree from Peking University in 2022. I was also the second place(2/983000) of the Henan College Entrance Exam in 2018.
 
-My research focuses on building foundation models for biomedicine, facilitating scientific discovery with deep learning techniques.
+My research focuses on extending AI into the real world. That includes real-world practice (e.g., clinical scenarios, as in GigaEHR) and real-world harnesses (e.g., physical devices such as microscopes, mass spectrometers, flow cytometers and liquid-handling robots), where a model has to operate physical hardware and reason over what comes back. I design the benchmark to lighten the direction and build the harnesses that make this possible: the tools, memory, loops and workflows that turn a model's raw capability into reliable work beyond virtual benchmarks.
 
 Here's my latest [CV](/assets/YongkangCV_2026Dec1st.pdf).
 
