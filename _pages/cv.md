@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-Here is a more detailed pdf version : [Yongkang's CV](/assets/YongkangCV_2026Oct7th.pdf).
+Here is a more detailed pdf version : [Yongkang's CV](/assets/YongkangCV_2026Dec1st.pdf).
 
 Education
 ======
@@ -22,9 +22,9 @@ Experience
 ======
 
 - Research Intern, Microsoft AI, Redmond, Jun 2026 - Sep 2026
-  - Designed EvoClinician, a self-evolving framework that builds fully interpretable and auditable medical intelligence from multimodal EHR data.
-  - Enabled autonomous co-evolution of a perception module that dynamically acquires missing features from the relevant modalities and a cognition module that refines its decision graph to exploit them for more accurate clinical predictions.
-  - Achieved state-of-the-art performance over EHR foundation models and generic baselines across diverse clinical tasks while remaining fully interpretable.
+  - Designed GigaEHR, a dual-process clinical AI framework where a frontier reasoning LLM (System 2) iteratively builds a transparent, locally calibrated decision program (System 1) from EHR data, which in turn provides cohort-level context to guide System 2 reasoning.
+  - Established System 1-guided inference as an efficient, cost-effective alternative to fine-tuning for aligning general-purpose LLM reasoning with local clinical distributions.
+  - Achieved state-of-the-art performance over EHR foundation models and standard baselines across 27 clinical tasks (MIMIC-IV, EHRSHOT, and a real-world oncology cohort), supporting zero-shot cross-institution transfer and multimodal EHR integration.
 - Research Scientist Intern, GE HealthCare, Seattle, May 2024 - Aug 2024
   - Developed a multi-agent system for single-cell analysis, enabling low-code solutions in the field.
   - Improved the accuracy of API invocation and parameter prediction over baseline agents.

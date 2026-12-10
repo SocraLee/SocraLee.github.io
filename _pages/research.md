@@ -7,11 +7,11 @@ redirect_from:
   - /research
 ---
 
-## EvoClinician: Self-Evolving System for White-Box Multimodal Clinical Reasoning
+## GigaEHR: Harnessing System 1 and System 2 for Clinical Reasoning over Electronic Health Records
 Jun 2026 – Sep 2026, Microsoft AI
-- Designed EvoClinician, a self-evolving framework that builds fully interpretable and auditable medical intelligence from multimodal EHR data.
-- Enabled autonomous co-evolution of a perception module that dynamically acquires missing features from the relevant modalities and a cognition module that refines its decision graph to exploit them for more accurate clinical predictions.
-- Achieved state-of-the-art performance over EHR foundation models and generic baselines across diverse clinical tasks while remaining fully interpretable.
+- Designed GigaEHR, a dual-process clinical AI framework where a frontier reasoning LLM (System 2) iteratively builds a transparent, locally calibrated decision program (System 1) from EHR data, which in turn provides cohort-level context to guide System 2 reasoning.
+- Established System 1-guided inference as an efficient, cost-effective alternative to fine-tuning for aligning general-purpose LLM reasoning with local clinical distributions.
+- Achieved state-of-the-art performance over EHR foundation models and standard baselines across 27 clinical tasks (MIMIC-IV, EHRSHOT, and a real-world oncology cohort), supporting zero-shot cross-institution transfer and multimodal EHR integration.
 
 
 ## MicroDiffuse3D: Foundation Model for 3D Microscopy Imaging Restoration

@@ -12,12 +12,14 @@ I am a PhD student from University of Washington, advised by [Prof. Sheng Wang](
 
 My research focuses on building foundation models for biomedicine, facilitating scientific discovery with deep learning techniques.
 
-Here's my latest [CV](/assets/YongkangCV_2026Oct7th.pdf).
+Here's my latest [CV](/assets/YongkangCV_2026Dec1st.pdf).
 
 **Contact**: yongkang@uw.edu
 
 # News
 
+* Evo2HiC has been accepted in principle at *Nature Genetics*.
+* The GigaEHR manuscript will be released soon. Stay tuned!
 * Yongkang completed a research internship at Microsoft AI, Redmond (Jun 2026 – Sep 2026).
 * Yongkang became a reviewer of RECOMB 2025.
 * Yongkang became a reviewer of RECOMB 2026.
@@ -26,7 +28,7 @@ Here's my latest [CV](/assets/YongkangCV_2026Oct7th.pdf).
 
 # Experience
 
-- **Research Intern**, Microsoft AI, Redmond (Jun 2026 – Sep 2026). Designed EvoClinician, a self-evolving framework that builds fully interpretable and auditable medical intelligence from multimodal EHR data, achieving state-of-the-art performance over EHR foundation models across diverse clinical tasks.
+- **Research Intern**, Microsoft AI, Redmond (Jun 2026 – Sep 2026). Designed GigaEHR, a dual-process clinical AI framework where a frontier reasoning LLM (System 2) iteratively builds a transparent, locally calibrated decision program (System 1) from EHR data, achieving state-of-the-art performance over EHR foundation models across 27 clinical tasks.
 - **Research Scientist Intern**, GE HealthCare, Seattle (May 2024 – Aug 2024). Developed a multi-agent system for single-cell analysis, enabling low-code solutions in the field.
 
 
